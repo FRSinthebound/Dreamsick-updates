@@ -55,11 +55,11 @@ nav a{text-decoration:none;padding:10px 0;white-space:nowrap}nav a:first-child{f
 </style>
 <section class="band" id="next"><div class="in"><h2>Coming next</h2><p>I can't say much yet. Here's a little.</p><div class="plan" id="plan"></div></div></section>
 <style>
-#support{background:rgba(1,14,18,.45)}#support .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px 70px;align-items:end}#support p{font-size:19px}.give{background:#f3fbfa;color:#05323b;padding:28px;border-radius:4px}.give h3{font-size:27px;margin-bottom:8px}.give p{font-size:17px!important}.give .btn{width:100%;justify-content:center}.give .wait{background:#cfe3e3;color:#05323b;cursor:default}
+#support{background:rgba(1,14,18,.45)}#support .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px 70px;align-items:end}#support p{font-size:19px}.follow{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:22px}.follow a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:6px;text-decoration-thickness:1.5px}.give{background:#f3fbfa;color:#05323b;padding:28px;border-radius:4px}.give h3{font-size:27px;margin-bottom:8px}.give p{font-size:17px!important}.give .btn{width:100%;justify-content:center}.give .wait{background:#cfe3e3;color:#05323b;cursor:default}
 @media(max-width:820px){#support .in{grid-template-columns:1fr}}
 footer{background:#02161c;padding:30px max(5vw,18px);color:var(--soft);font-size:16px}footer div{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
 </style>
-<section class="band" id="support"><div class="in"><div><h2>Help me build this game</h2><p>I'm a single developer making Dreamsick on my own. Any donation, big or small, helps me build this game.</p><p>A donation is a gift. It doesn't buy a copy of the game or unlock anything in it.</p></div><div class="give"><h3>Donate</h3><p id="gtext"></p><div id="give"></div></div></div></section>
+<section class="band" id="support"><div class="in"><div><h2>Help me build this game</h2><p>I'm a single developer making Dreamsick on my own. Any donation, big or small, helps me build this game.</p><p>A donation is a gift. It doesn't buy a copy of the game or unlock anything in it.</p><p class="follow"><a href="https://www.tiktok.com/@officialdreamsick" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@dreamsickofficial" target="_blank" rel="noopener">YouTube</a><a href="https://ko-fi.com/dreamsick" target="_blank" rel="noopener">Ko-fi</a></p></div><div class="give"><h3>Donate</h3><p id="gtext"></p><div id="give"></div></div></div></section>
 <footer><div><span>Dreamsick has jumpscares, loud sounds and flashing lights.</span><span>&copy; 2026 Dreamsick</span></div></footer>
 <style>
 #deep{height:100svh;position:relative}#door{position:fixed;padding:0;border:0;background:none;cursor:pointer;z-index:2}
@@ -72,7 +72,7 @@ footer{background:#02161c;padding:30px max(5vw,18px);color:var(--soft);font-size
 <script>
 {
 /* ===== the parts that change ===== */
-const DONATE=''; // the donation page's address goes here
+const DONATE='https://ko-fi.com/dreamsick'; // the donation page's address goes here
 const UPDATES=[
  {v:'0.9.3',d:'December 30, 2026',t:'Four places rebuilt',n:['The Mall food court has four food stalls with neon signs and menus, real tables and a drinks machine.','The Play Place looks like a real old playground, with slides bolted together in sections and pipes across the roof.','The Garage has pipes, parking bays, cones, drains and oil stains.','The Aquarium has lit signs, round windows with jellyfish and a rail in front of the glass.'],f:['The Garage was too dark in places. It is a little brighter where the lamps still work.']},
  {v:'0.9.2',d:'December 29, 2026',t:'New Tall Man, new jumpscares',n:['The Tall Man is completely new, with a cracked mask, a real eye behind it and a jaw that drops open.','The lights die one by one toward you before a jumpscare, and everything goes quiet.','Walls peel, water leaks through and floors look worn.'],f:[]},
@@ -82,7 +82,7 @@ const PLAN=[['Soon',['Something in the water is changing','Some places won\'t lo
 const E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),$=i=>document.getElementById(i);
 $('log').innerHTML=UPDATES.map(u=>`<article class="up"><div><h3>${E(u.v)}</h3><time>${E(u.d)}</time></div><div><h4>${E(u.t)}</h4><ul>${u.n.map(x=>`<li><b>New</b><span>${E(x)}</span></li>`).join('')}${u.f.map(x=>`<li><b class="fix">Fixed</b><span>${E(x)}</span></li>`).join('')}</ul></div></article>`).join('');
 $('plan').innerHTML=PLAN.map(([h,l])=>`<div><h3>${E(h)}</h3><ul>${l.map(x=>`<li>${E(x)}</li>`).join('')}</ul></div>`).join('');
-$('gtext').textContent=DONATE?'You choose how much. It opens in a new tab.':'The donation page is being set up. Check back soon.';
+$('gtext').textContent=DONATE?'You choose how much. It opens my Ko-fi page.':'The donation page is being set up. Check back soon.';
 $('give').innerHTML=DONATE?`<a class="btn" href="${E(DONATE)}" target="_blank" rel="noopener">Donate</a>`:'<span class="btn wait">Opening soon</span>';
 const reel=$('reel'),go=k=>{const w=reel.firstElementChild.offsetWidth+14;reel.scrollTo({left:(Math.round(reel.scrollLeft/w)+k)*w,behavior:'smooth'})};
 $('prev').onclick=()=>go(-1);$('nextpic').onclick=()=>go(1);reel.onkeydown=e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k){e.preventDefault();go(k)}};
