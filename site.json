@@ -1,0 +1,105 @@
+{
+ "updates": [
+  {
+   "v": "0.9.12",
+   "d": "December 30, 2026",
+   "t": "New suits and Player IDs",
+   "n": [
+    "Brand new suits for both players, with real gas masks, straps and work boots.",
+    "Every player has a Player ID now, in Settings under Game.",
+    "Real climbing for ladders and pool edges.",
+    "Hiding in a closet is a lot scarier if you get found."
+   ],
+   "f": [
+    "You could see through your own body when you looked down.",
+    "Slides can be entered from both ends again.",
+    "Pausing alone now freezes everything.",
+    "Balls can be knocked out of the ball pit."
+   ]
+  },
+  {
+   "v": "0.9.7",
+   "d": "December 30, 2026",
+   "t": "Scarier monsters",
+   "n": [
+    "Monsters look scarier and move in ways you won't expect.",
+    "New water monster, new mannequins, and a better Field of Doors and Bedroom."
+   ],
+   "f": [
+    "Stuck spots on all 16 levels.",
+    "Monsters could be in different places on each player's screen."
+   ]
+  },
+  {
+   "v": "0.9.3",
+   "d": "December 30, 2026",
+   "t": "Four places rebuilt",
+   "n": [
+    "The Mall food court has four food stalls with neon signs and menus, real tables and a drinks machine.",
+    "The Play Place looks like a real old playground, with slides bolted together in sections and pipes across the roof.",
+    "The Garage has pipes, parking bays, cones, drains and oil stains.",
+    "The Aquarium has lit signs, round windows with jellyfish and a rail in front of the glass."
+   ],
+   "f": [
+    "The Garage was too dark in places. It is a little brighter where the lamps still work."
+   ]
+  },
+  {
+   "v": "0.9.2",
+   "d": "December 29, 2026",
+   "t": "New Tall Man, new jumpscares",
+   "n": [
+    "The Tall Man is completely new, with a cracked mask, a real eye behind it and a jaw that drops open.",
+    "The lights die one by one toward you before a jumpscare, and everything goes quiet.",
+    "Walls peel, water leaks through and floors look worn."
+   ],
+   "f": []
+  },
+  {
+   "v": "0.9.1",
+   "d": "December 29, 2026",
+   "t": "New Crawler and Hotel",
+   "n": [
+    "The Crawler has a whole new body and moves like something alive.",
+    "The Hotel is rebuilt with panelled walls, wall lamps and numbered doors."
+   ],
+   "f": [
+    "The Crawler went through closed doors when it was on the ceiling. Now it opens them.",
+    "The end of the Hotel hallway was a bright square. Now it fades into darkness."
+   ]
+  }
+ ],
+ "plan": [
+  [
+   "Soon",
+   [
+    "Look in the mirror",
+    "Somebody filled the pool",
+    "Bug fixes"
+   ]
+  ],
+  [
+   "After that",
+   [
+    "It's going to sound different in there",
+    "New dreams"
+   ]
+  ],
+  [
+   "Later",
+   [
+    "The Steam page",
+    "New dreams with different goals"
+   ]
+  ]
+ ],
+ "creators": {
+  "open": false,
+  "url": "",
+  "text": "Do you make videos or stream? When applications open, you can apply for the Content Creator title. It floats over your name in the game, where everyone can see it.",
+  "need": [
+   "A minimum number of followers and views. The exact numbers will be posted here.",
+   "Your Player ID. It is in the game, in Settings under Game."
+  ]
+ }
+}
