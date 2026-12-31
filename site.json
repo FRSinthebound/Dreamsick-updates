@@ -1,6 +1,25 @@
 {
  "updates": [
   {
+   "v": "0.9.13",
+   "d": "December 30, 2026",
+   "t": "Real mirrors, real water",
+   "n": [
+    "Bathroom mirrors work now. Look behind you.",
+    "The kiddie pool has real water that ripples, splashes and moves when you walk in it.",
+    "Bushes, dirt paths and far away grass look a lot more real.",
+    "Discord can show which dream you're in. You can turn it off in Settings.",
+    "Beating the game starts you over from the first dream."
+   ],
+   "f": [
+    "The red door in the Play Place had wall pads going through it.",
+    "Kitchen windows, beds and toilet lids that went through things.",
+    "Grass inside houses and on doormats, and dirt over the front steps.",
+    "Door numbers floating in the Field of Doors.",
+    "Your head could go through the Aquarium tunnel."
+   ]
+  },
+  {
    "v": "0.9.12",
    "d": "December 30, 2026",
    "t": "New suits and Player IDs",
@@ -73,15 +92,13 @@
   [
    "Soon",
    [
-    "Look in the mirror",
-    "Somebody filled the pool",
+    "It's going to sound different in there",
     "Bug fixes"
    ]
   ],
   [
    "After that",
    [
-    "It's going to sound different in there",
     "New dreams"
    ]
   ],
