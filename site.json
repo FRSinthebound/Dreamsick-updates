@@ -1,6 +1,19 @@
 {
  "updates": [
   {
+   "v": "0.9.15",
+   "d": "December 31, 2026",
+   "t": "New suit",
+   "n": [
+    "A completely new suit with a gas mask, air pack, hoses, pouches and heavy boots.",
+    "Real folds and worn fabric that bend when you walk, run and crouch.",
+    "You can see your own gear when you look down."
+   ],
+   "f": [
+    "Cleaner view of your arms when you climb out of the pool."
+   ]
+  },
+  {
    "v": "0.9.14",
    "d": "December 31, 2026",
    "t": "A real person in the suit",
