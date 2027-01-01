@@ -1,6 +1,15 @@
 {
  "updates": [
   {
+   "v": "0.9.20",
+   "d": "January 1, 2027",
+   "t": "The missing door",
+   "n": [],
+   "f": [
+    "In The House, the red door could be missing, so the level could not be finished."
+   ]
+  },
+  {
    "v": "0.9.19",
    "d": "January 1, 2027",
    "t": "Smoother levels",
