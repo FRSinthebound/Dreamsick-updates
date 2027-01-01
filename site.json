@@ -1,6 +1,19 @@
 {
  "updates": [
   {
+   "v": "0.9.16",
+   "d": "January 1, 2027",
+   "t": "A better gas mask",
+   "n": [
+    "The gas mask has a lot more detail: shiny lenses, scratches, dust and worn edges.",
+    "The hood and shoulders look smoother and more natural."
+   ],
+   "f": [
+    "The yellow hood showed over one side of the mask.",
+    "The patch on the sleeve was doubled."
+   ]
+  },
+  {
    "v": "0.9.15",
    "d": "December 31, 2026",
    "t": "New suit",
