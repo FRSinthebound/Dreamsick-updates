@@ -1,6 +1,17 @@
 {
  "updates": [
   {
+   "v": "0.9.19",
+   "d": "January 1, 2027",
+   "t": "A better gas mask",
+   "n": [
+    "Fixed something that could make every level lag"
+   ],
+   "f": [
+    "Fixed something that could make every level lag"
+   ]
+  },
+  {
    "v": "0.9.16",
    "d": "January 1, 2027",
    "t": "A better gas mask",
