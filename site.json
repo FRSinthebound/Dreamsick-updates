@@ -1,6 +1,24 @@
 {
  "updates": [
   {
+   "v": "0.9.14",
+   "d": "December 31, 2026",
+   "t": "A real person in the suit",
+   "n": [
+    "The character is new. There's a real person in the suit, and you can see their face.",
+    "Walking and running are made from recordings of real people.",
+    "Jump in the pool and water splashes onto the floor, makes puddles and slowly dries.",
+    "You leave wet footprints when you climb out.",
+    "Floor tiles look real now, with scuffs, scratches and dirt in the corners."
+   ],
+   "f": [
+    "Sometimes you had to hold a mouse button and drag to look around.",
+    "Your sleeves looked cut off when you climbed out of the pool.",
+    "Flickering surfaces in most of the dreams.",
+    "Grass growing over curbs, and hedges with open ends."
+   ]
+  },
+  {
    "v": "0.9.13",
    "d": "December 30, 2026",
    "t": "Real mirrors, real water",
@@ -115,7 +133,7 @@
   "url": "",
   "text": "Do you make videos or stream? When applications open, you can apply for the Content Creator title. It floats over your name in the game, where everyone can see it.",
   "need": [
-   "A minimum number of followers and views. The exact numbers will be posted here.",
+   "1,000 followers, and one Dreamsick video with 10,000 real views.",
    "Your Player ID. It is in the game, in Settings under Game."
   ]
  }
